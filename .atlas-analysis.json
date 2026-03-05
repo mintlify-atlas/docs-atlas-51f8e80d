@@ -1,0 +1,279 @@
+{
+  "projectType": "framework",
+  "projectName": "HexStrike AI",
+  "projectDescription": "AI-powered MCP cybersecurity automation platform with 150+ security tools and 12+ autonomous AI agents for penetration testing, bug bounty automation, and security research.",
+  "theme": "aspen",
+  "primaryColor": "#bd0622",
+  "lightColor": "#540810",
+  "darkColor": "#050404",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Getting Started",
+            "pages": [
+              "introduction",
+              "quickstart",
+              "installation",
+              "configuration"
+            ]
+          },
+          {
+            "group": "Core Concepts",
+            "pages": [
+              "concepts/architecture",
+              "concepts/mcp-protocol",
+              "concepts/ai-agents",
+              "concepts/intelligent-decision-engine"
+            ]
+          },
+          {
+            "group": "AI Client Integration",
+            "pages": [
+              "integration/claude-desktop",
+              "integration/vscode-copilot",
+              "integration/cursor",
+              "integration/roo-code",
+              "integration/custom-clients"
+            ]
+          },
+          {
+            "group": "Security Tools",
+            "pages": [
+              "tools/overview",
+              "tools/network-reconnaissance",
+              "tools/web-application",
+              "tools/authentication",
+              "tools/binary-analysis",
+              "tools/cloud-security",
+              "tools/ctf-forensics",
+              "tools/osint-intelligence"
+            ]
+          },
+          {
+            "group": "AI Agents",
+            "pages": [
+              "agents/overview",
+              "agents/bug-bounty-workflow",
+              "agents/ctf-solver",
+              "agents/cve-intelligence",
+              "agents/exploit-generator",
+              "agents/vulnerability-correlator"
+            ]
+          },
+          {
+            "group": "Workflows",
+            "pages": [
+              "workflows/penetration-testing",
+              "workflows/bug-bounty-hunting",
+              "workflows/ctf-challenges",
+              "workflows/vulnerability-assessment",
+              "workflows/security-research"
+            ]
+          },
+          {
+            "group": "Advanced Features",
+            "pages": [
+              "advanced/browser-automation",
+              "advanced/smart-caching",
+              "advanced/process-management",
+              "advanced/error-recovery",
+              "advanced/performance-optimization"
+            ]
+          },
+          {
+            "group": "Guides",
+            "pages": [
+              "guides/troubleshooting",
+              "guides/security-best-practices",
+              "guides/legal-ethical-use",
+              "guides/contributing"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "API Reference",
+        "groups": [
+          {
+            "group": "Core APIs",
+            "pages": [
+              "api/server-endpoints",
+              "api/health-telemetry",
+              "api/command-execution",
+              "api/process-management"
+            ]
+          },
+          {
+            "group": "Intelligence APIs",
+            "pages": [
+              "api/intelligence/analyze-target",
+              "api/intelligence/select-tools",
+              "api/intelligence/optimize-parameters",
+              "api/intelligence/vulnerability-correlation"
+            ]
+          },
+          {
+            "group": "Network Tools",
+            "pages": [
+              "api/tools/nmap",
+              "api/tools/rustscan",
+              "api/tools/masscan",
+              "api/tools/autorecon",
+              "api/tools/amass",
+              "api/tools/subfinder"
+            ]
+          },
+          {
+            "group": "Web Application Tools",
+            "pages": [
+              "api/tools/gobuster",
+              "api/tools/feroxbuster",
+              "api/tools/ffuf",
+              "api/tools/nuclei",
+              "api/tools/sqlmap",
+              "api/tools/wpscan",
+              "api/tools/nikto",
+              "api/tools/httpx",
+              "api/tools/katana"
+            ]
+          },
+          {
+            "group": "Authentication Tools",
+            "pages": [
+              "api/tools/hydra",
+              "api/tools/john",
+              "api/tools/hashcat",
+              "api/tools/netexec",
+              "api/tools/evil-winrm"
+            ]
+          },
+          {
+            "group": "Binary Analysis Tools",
+            "pages": [
+              "api/tools/ghidra",
+              "api/tools/radare2",
+              "api/tools/gdb",
+              "api/tools/binwalk",
+              "api/tools/volatility",
+              "api/tools/pwntools"
+            ]
+          },
+          {
+            "group": "Cloud Security Tools",
+            "pages": [
+              "api/tools/prowler",
+              "api/tools/scout-suite",
+              "api/tools/trivy",
+              "api/tools/kube-hunter",
+              "api/tools/kube-bench"
+            ]
+          },
+          {
+            "group": "CTF & Forensics Tools",
+            "pages": [
+              "api/tools/steghide",
+              "api/tools/foremost",
+              "api/tools/exiftool",
+              "api/tools/stegsolve"
+            ]
+          },
+          {
+            "group": "OSINT Tools",
+            "pages": [
+              "api/tools/theharvester",
+              "api/tools/sherlock",
+              "api/tools/spiderfoot",
+              "api/tools/recon-ng"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "150+ professional cybersecurity tools integrated via MCP protocol",
+    "12+ specialized autonomous AI agents for intelligent automation",
+    "FastMCP integration for seamless AI agent communication",
+    "Intelligent decision engine for tool selection and parameter optimization",
+    "Advanced browser automation with headless Chrome and Selenium",
+    "Smart caching system with LRU eviction for performance",
+    "Real-time process management and monitoring dashboard",
+    "Comprehensive error recovery and graceful degradation",
+    "Bug bounty workflow automation with vulnerability correlation",
+    "CTF challenge solver with automated exploit generation",
+    "CVE intelligence monitoring and exploit analysis",
+    "Multi-cloud security assessment (AWS, Azure, GCP)",
+    "Binary analysis and reverse engineering capabilities",
+    "OSINT and reconnaissance automation",
+    "Visual output with vulnerability cards and risk analysis"
+  ],
+  "publicApiSurface": [
+    "nmap_scan()",
+    "gobuster_scan()",
+    "nuclei_scan()",
+    "sqlmap_scan()",
+    "amass_scan()",
+    "subfinder_scan()",
+    "ffuf_scan()",
+    "feroxbuster_scan()",
+    "wpscan_analyze()",
+    "prowler_scan()",
+    "trivy_scan()",
+    "kube_hunter_scan()",
+    "hydra_brute_force()",
+    "hashcat_crack()",
+    "ghidra_analyze()",
+    "radare2_analyze()",
+    "gdb_analyze()",
+    "volatility_analyze()",
+    "binwalk_analyze()",
+    "steghide_extract()",
+    "theharvester_osint()",
+    "sherlock_username_search()",
+    "netexec_scan()",
+    "rustscan_fast_scan()",
+    "masscan_fast_port_scan()",
+    "autorecon_comprehensive_scan()",
+    "nikto_scan()",
+    "httpx_probe()",
+    "katana_crawl()",
+    "dalfox_xss_scan()",
+    "arjun_parameter_discovery()",
+    "paramspider_mine()",
+    "enum4linux_scan()",
+    "smbmap_scan()",
+    "evil_winrm_connect()",
+    "john_crack()",
+    "checksec_analyze()",
+    "ropgadget_search()",
+    "pwntools_exploit()",
+    "angr_symbolic_execution()",
+    "foremost_carve()",
+    "exiftool_metadata()",
+    "scout_suite_audit()",
+    "kube_bench_check()",
+    "docker_bench_security_scan()",
+    "checkov_iac_scan()",
+    "terrascan_iac_scan()",
+    "recon_ng_scan()",
+    "spiderfoot_scan()",
+    "browser_agent_navigate()",
+    "browser_agent_screenshot()",
+    "browser_agent_analyze_forms()",
+    "execute_command()",
+    "/health",
+    "/api/command",
+    "/api/telemetry",
+    "/api/cache/stats",
+    "/api/intelligence/analyze-target",
+    "/api/intelligence/select-tools",
+    "/api/intelligence/optimize-parameters",
+    "/api/processes/list",
+    "/api/processes/status/<pid>",
+    "/api/processes/terminate/<pid>",
+    "/api/processes/dashboard"
+  ]
+}
